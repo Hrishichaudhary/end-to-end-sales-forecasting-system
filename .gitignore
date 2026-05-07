@@ -1,0 +1,8 @@
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.DS_Store
+.env
+Assignment Objective
+Forecasting Case- Study.xlsx - Sheet1.csv
+forecasting-project.mp4
